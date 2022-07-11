@@ -1,3 +1,5 @@
+## Issues with the 10-pin mini DIN
+
 The Sega Saturn opted for a strange 10-pin mini DIN connector for its AV output. Decades of abuse and oxidation has rendered a lot of them inoperable. Some horror story has it shorting +5V to GND internally, almost killing the machine itself.
 
 <img src="../raw/main/Pics/flaky10din.jpg" width="600px" />
@@ -16,6 +18,8 @@ This is why I made this decision - the 10-pin mini DIN connector has to go.
 
 <img src="../raw/main/Pics/3-10_din.jpg" width="400px" />
 
+## Standard explained
+
 Looking at the Saturn's schematic, its RGB lines are properly DC-decoupled with 220uF caps. Its CSync line needs to be attenuated and DC-decoupled for normal 75 ohm devices. This is very similar to an XRGB 8-pin DIN video cable, which is just straight pass-throughs with no extra components.
 
 Consoles that use 8-pin mini DIN RGBS cables that I am aware of:
@@ -24,6 +28,8 @@ Consoles that use 8-pin mini DIN RGBS cables that I am aware of:
 - Supergun Minigun
 
 If you have a cable for any of these devices above, you are already set!
+
+## Compatible cables
 
 <img src="../raw/main/Pics/8din_scart.jpg" width="400px" />
 
